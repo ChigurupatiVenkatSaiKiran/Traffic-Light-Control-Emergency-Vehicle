@@ -1,0 +1,9 @@
+Arduino Mega 2560
+RF Transmitter
+RF Receiver
+GSM Module
+HT12 Encoder
+HT12 Decoder
+LEDs
+LCD Display
+Power Supply

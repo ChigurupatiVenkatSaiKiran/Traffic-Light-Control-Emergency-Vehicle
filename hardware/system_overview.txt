@@ -1,0 +1,3 @@
+The system uses RF communication to detect emergency vehicles.
+A microcontroller controls traffic signals by overriding normal
+signal timing when an emergency signal is received.
