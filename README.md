@@ -78,8 +78,8 @@ A 16×2 LCD is used to display system status and signal information.
 ## Project Structure
 - src/       → Control logic (Python)
 - hardware/  → Hardware details
-- report/      → Project report
-- images/      → project images
+- report/    → Project report
+- images/    → project images
 
 ---
 
